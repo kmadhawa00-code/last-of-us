@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Episodes | The Last of Us</title>
+    <meta name="description" content="List of Season 1 Episodes for The Last of Us TV Series.">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .episode-list {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .episode-card {
+            display: flex;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .episode-card:hover {
+            transform: scale(1.02);
+            border-color: var(--accent);
+            background: rgba(255,255,255,0.08);
+        }
+        .episode-img {
+            width: 300px;
+            background-size: cover;
+            background-position: center;
+        }
+        .episode-content {
+            padding: 2rem;
+            flex: 1;
+        }
+        .episode-meta {
+            color: var(--accent);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .episode-card {
+                flex-direction: column;
+            }
+            .episode-img {
+                width: 100%;
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo"><a href="index.html">TLOU</a></div>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="episodes.html" class="active">Episodes</a>
+            <a href="cast.html">Cast</a>
+            <a href="lore.html">Lore</a>
+            <a href="gallery.html">Gallery</a>
+        </div>
+    </nav>
+
+    <header class="page-header" style="background-image: url('assets/tlou_survivors_1775212800961.png'); height: 40vh;">
+        <div class="header-content fade-in">
+            <h1>Season 1 Episodes</h1>
+            <p>Follow the harrowing journey across a ravaged America.</p>
+        </div>
+    </header>
+
+    <section class="container">
+        <div class="episode-list">
+            <!-- Episode 1 -->
+            <div class="episode-card fade-in">
+                <div class="episode-img" style="background-image: url('assets/tlou_hero_bg_1775212749568.png');"></div>
+                <div class="episode-content">
+                    <div class="episode-meta">Episode 1 &bull; 1h 21m</div>
+                    <h2>When You're Lost in the Darkness</h2>
+                    <p style="color: var(--text-muted); margin-top: 1rem;">After a global pandemic destroys civilization, a hardened survivor takes charge of a 14-year-old girl who may be humanity's last hope.</p>
+                </div>
+            </div>
+
+            <!-- Episode 2 -->
+            <div class="episode-card fade-in">
+                <div class="episode-img" style="background-image: url('assets/tlou_fungus_1775212879296.png');"></div>
+                <div class="episode-content">
+                    <div class="episode-meta">Episode 2 &bull; 52m</div>
+                    <h2>Infected</h2>
+                    <p style="color: var(--text-muted); margin-top: 1rem;">After escaping the quarantine zone, Joel and Tess clash over Ellie's fate while navigating the ruins of Boston.</p>
+                </div>
+            </div>
+
+            <!-- Episode 3 -->
+            <div class="episode-card fade-in">
+                <div class="episode-img" style="background-image: url('assets/tlou_survivors_1775212800961.png');"></div>
+                <div class="episode-content">
+                    <div class="episode-meta">Episode 3 &bull; 1h 15m</div>
+                    <h2>Long, Long Time</h2>
+                    <p style="color: var(--text-muted); margin-top: 1rem;">When a stranger approaches his compound, survivalist Bill forges an unlikely connection. Later, Joel and Ellie seek Bill's guidance.</p>
+                </div>
+            </div>
+            
+            <!-- Episode 4 -->
+            <div class="episode-card fade-in">
+                <div class="episode-img" style="background-image: url('assets/tlou_clicker_1775212859274.png');"></div>
+                <div class="episode-content">
+                    <div class="episode-meta">Episode 4 &bull; 45m</div>
+                    <h2>Please Hold to My Hand</h2>
+                    <p style="color: var(--text-muted); margin-top: 1rem;">After a harrowing journey, Joel and Ellie are forced to navigate through a dangerous city controlled by a heavily armed rebel group.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 The Last of Us Fan Project.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

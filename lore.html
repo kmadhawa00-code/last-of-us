@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Lore & Infected | The Last of Us</title>
+    <meta name="description" content="Learn about the Cordyceps Brain Infection and the ruined world of The Last of Us.">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .lore-section {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+            margin-bottom: 6rem;
+        }
+        .lore-section:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+        .lore-img {
+            flex: 1;
+            height: 400px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            border: 1px solid var(--glass-border);
+        }
+        .lore-text {
+            flex: 1;
+        }
+        .lore-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+        @media (max-width: 768px) {
+            .lore-section, .lore-section:nth-child(even) {
+                flex-direction: column;
+            }
+            .lore-img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo"><a href="index.html">TLOU</a></div>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="episodes.html">Episodes</a>
+            <a href="cast.html">Cast</a>
+            <a href="lore.html" class="active">Lore</a>
+            <a href="gallery.html">Gallery</a>
+        </div>
+    </nav>
+
+    <header class="page-header" style="background-image: url('assets/tlou_fungus_1775212879296.png'); height: 50vh;">
+        <div class="header-content fade-in">
+            <h1>The Cordyceps Infection</h1>
+            <p>A mutated fungus that decimated mankind.</p>
+        </div>
+    </header>
+
+    <section class="container" style="padding-top: 4rem;">
+        
+        <div class="lore-section fade-in">
+            <div class="lore-img" style="background-image: url('assets/tlou_fungus_1775212879296.png');"></div>
+            <div class="lore-text">
+                <h2>CBI: The Origin</h2>
+                <p>The Cordyceps Brain Infection (CBI) is a parasitic fungal infection that ravaged mankind. The fungus infects the brain, mutating the host and turning them into highly aggressive, zombie-like creatures solely focused on spreading the infection to others.</p>
+            </div>
+        </div>
+
+        <div class="lore-section fade-in">
+            <div class="lore-img" style="background-image: url('assets/tlou_clicker_1775212859274.png');"></div>
+            <div class="lore-text">
+                <h2 style="color: var(--accent-red);">Stage 3: The Clickers</h2>
+                <p>Clickers are the third stage of the Infected and take roughly a year to reach this stage of infection. They have had prolonged exposure to the fungus, which has spread all over their face, blinding them. They use echolocation to navigate, producing terrifying clicking sounds.</p>
+            </div>
+        </div>
+
+        <div class="lore-section fade-in">
+            <div class="lore-img" style="background-image: url('assets/tlou_hero_bg_1775212749568.png');"></div>
+            <div class="lore-text">
+                <h2>FEDRA & Quarantines</h2>
+                <p>After the outbreak, the military took control of the country, forming quarantine zones. The Federal Disaster Response Agency (FEDRA) took over control of the US military and declared martial law, heavily oppressing the survivors living within QZs.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 The Last of Us Fan Project.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

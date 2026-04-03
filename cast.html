@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cast & Crew | The Last of Us</title>
+    <meta name="description" content="Cast and Characters of The Last of Us TV Series.">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .cast-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .cast-card {
+            background: linear-gradient(145deg, var(--bg-dark), rgba(20, 25, 30, 0.8));
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            transition: var(--transition);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        .cast-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; height: 4px;
+            background: var(--accent);
+            opacity: 0;
+            transition: var(--transition);
+        }
+        .cast-card:hover {
+            transform: translateY(-10px);
+            background: var(--glass);
+        }
+        .cast-card:hover::before {
+            opacity: 1;
+        }
+        .cast-avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: #222;
+            margin: 0 auto 1.5rem;
+            border: 3px solid var(--accent);
+            background-size: cover;
+            background-position: center;
+        }
+        .cast-name {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .cast-role {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo"><a href="index.html">TLOU</a></div>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="episodes.html">Episodes</a>
+            <a href="cast.html" class="active">Cast</a>
+            <a href="lore.html">Lore</a>
+            <a href="gallery.html">Gallery</a>
+        </div>
+    </nav>
+
+    <header class="page-header" style="height: 35vh; background: var(--bg-darker);">
+        <div class="header-content fade-in">
+            <h1>Cast & Characters</h1>
+            <p>The survivors making their way through the apocalypse.</p>
+        </div>
+    </header>
+
+    <section class="container">
+        <div class="cast-grid">
+            <div class="cast-card fade-in" style="transition-delay: 0.1s;">
+                <div class="cast-avatar" style="background-image: url('assets/tlou_joel_1775213325241.png');"></div>
+                <h3 class="cast-name">Pedro Pascal</h3>
+                <div class="cast-role">Joel Miller</div>
+            </div>
+            
+            <div class="cast-card fade-in" style="transition-delay: 0.2s;">
+                <div class="cast-avatar" style="background-image: url('assets/tlou_ellie_1775213344270.png');"></div>
+                <h3 class="cast-name">Bella Ramsey</h3>
+                <div class="cast-role">Ellie Williams</div>
+            </div>
+            
+            <div class="cast-card fade-in" style="transition-delay: 0.3s;">
+                <div class="cast-avatar" style="background-image: url('https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&h=300&fit=crop'); filter: grayscale(30%) contrast(120%);"></div>
+                <h3 class="cast-name">Gabriel Luna</h3>
+                <div class="cast-role">Tommy Miller</div>
+            </div>
+            
+            <div class="cast-card fade-in" style="transition-delay: 0.4s;">
+                <div class="cast-avatar" style="background-image: url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300&h=300&fit=crop'); filter: grayscale(30%) contrast(120%);"></div>
+                <h3 class="cast-name">Anna Torv</h3>
+                <div class="cast-role">Tess Servopoulos</div>
+            </div>
+            
+            <div class="cast-card fade-in" style="transition-delay: 0.5s;">
+                <div class="cast-avatar" style="background-image: url('https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&dpr=1'); filter: grayscale(30%) contrast(120%); background-size: cover;"></div>
+                <h3 class="cast-name">Merle Dandridge</h3>
+                <div class="cast-role">Marlene</div>
+            </div>
+            
+            <div class="cast-card fade-in" style="transition-delay: 0.6s;">
+                <div class="cast-avatar" style="background-image: url('https://images.unsplash.com/photo-1534308143481-c55f00be8bd7?w=300&h=300&fit=crop'); filter: grayscale(30%) contrast(120%);"></div>
+                <h3 class="cast-name">Nick Offerman</h3>
+                <div class="cast-role">Bill</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 The Last of Us Fan Project.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
